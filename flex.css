@@ -1,0 +1,42 @@
+.flex-container {
+    display: flex;
+    border-style: solid;
+    border-width: 5px;
+    border-color: red;
+    flex-direction: row;
+}
+
+.nav_bar {
+    display: flex;
+    border-style: solid;
+    border-width: 5px;
+    border-color: rgb(255, 0, 200);
+    flex-direction: row;
+}
+
+.flex-container2 {
+    display: flex;
+    border-style: solid;
+    border-width: 5px;
+    border-color: rgb(0, 255, 51);
+    flex-direction: row;
+}
+
+.flex-container3 {
+    display: flex;
+    border-style: solid;
+    border-width: 5px;
+    border-color: aquamarine;
+    flex-direction: column;
+}
+
+.flex-item {
+    border-style: solid;
+    border-width: 2px;
+    border-color: red;
+}
+
+/*  */
+html {
+    scroll-behavior: smooth ;
+}
