@@ -4,17 +4,19 @@
     <head>
         <title>Who is Terwel?</title>
         <link rel="stylesheet" type="text/css" href="flex.css" />
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 
     </head>
 
     <body>
-        <nav id="top">
+        <nav>
             <div class="nav_bar">
+                        <div class="flex-item" style="flex: 0.2"></div>
                         <div class="flex-item" style="flex: 1">
-                            <img src="assets/J.png" alt="Logo" width="50" height="50">
+                            <img src="assets/J.png" alt="Logo" width="50" height="50" class="invert-logo">
                         </div>  
                         <div class="flex-item" style="flex: 1">
-                            <a href="#portait">Portrait</a>
+                            <a href="#top">Portrait</a>
                         </div>
                         <div class="flex-item" style="flex: 1">
                             <a href="#projects">Projects</a>
@@ -29,12 +31,21 @@
         </nav>
 
         <div class="flex-container3">
-            <div class="flex-item" id="portrait" style="flex: 3">
-                <h1>What do I look like?</h1>
-                <img src="assets/IMG_3577.JPG" alt="CBI-UPLB Portrait">
+
+            <div class="flex-item" style="flex: 1" id="top">
+                <h1>Jade Brian Terwel, a Computer Scientist</h1>
             </div>
-            <div class="flex-item" id="projects" style="flex: 3">
-                <h1>Featured Projects</h1>
+
+            <div class="flex-item" id="portrait" style="flex: 3">
+                <h2>What do I look like?</h2>
+                <center>
+                    <img src="assets/IMG_3577.JPG" alt="CBI-UPLB Portrait">
+                </center>
+                
+            </div>
+
+            <div class="flex-item" id="projects" style="flex: 1">
+                <h2>Featured Projects</h2>
                 <ul>
                     <li>2-Player 2D Fighting Game</li>
                         <p>
@@ -77,7 +88,7 @@
 
         <div class="flex-container2">
             <div class="flex-item" id="skills" style="flex: 3">
-                <h1>Skills</h1>
+                <h2>Skills</h2>
                 <ul>
                     <li>Python</li>
                     <li>C</li>
@@ -91,8 +102,8 @@
                 </ul>
             </div>
             <div class="flex-item" id="autobiography" style="flex: 3">
-                <h1>Autobiography</h1>
-                <p>I am Jade Brian Terwel, born on 6th of March 2004 in Quezon City. Raised in a family of 4 children. I grew up in a religious family. I am an active member of a choir and a technical crew for worship services in our Church.
+                <h2>Autobiography</h2>
+                <p> I am Jade Brian Terwel, born on 6th of March 2004 in Quezon City. Raised in a family of 4 children. I grew up in a religious family. I am an active member of a choir and a technical crew for worship services in our Church.
                     i studied at the New Era University during my elementary days, before I graduate, I transefered to a public school, Cubao Elementaty School.
                     It has been a hard adjustment for me since I do not have any friends when I changed schools.
                     Luckily, I met some very nice people that I get friends with even though I am very shy and sometimes intimidating.

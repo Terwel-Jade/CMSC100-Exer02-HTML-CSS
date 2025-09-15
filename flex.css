@@ -1,45 +1,72 @@
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #222;
+    z-index: 1000;
+    padding: 10px;
+}
+
+body {
+    padding-top: 60px;
+    border: 70%;
+    /* padding-left: 20px;
+    padding-right: 20px; */
+}
+
 .flex-container {
     display: flex;
-    border-style: solid;
-    border-width: 5px;
-    border-color: red;
     flex-direction: row;
 }
 
 .nav_bar {
     display: flex;
-    border-style: solid;
-    border-width: 5px;
-    border-color: rgb(255, 0, 200);
     flex-direction: row;
+    justify-content: center;
+    align-items: center;
 }
 
 .flex-container2 {
     display: flex;
-    border-style: solid;
-    border-width: 5px;
-    border-color: rgb(0, 255, 51);
     flex-direction: row;
+    background-color: whitesmoke;
+    border-radius: 20px;
 }
 
 .flex-container3 {
     display: flex;
-    border-style: solid;
-    border-width: 5px;
-    border-color: aquamarine;
     flex-direction: column;
 }
 
 .flex-item {
-    border-style: solid;
     border-width: 2px;
-    border-color: red;
+    padding-left: 5%;
+    padding-right: 5%;
+}
+
+.flex-item a {
+    color: beige;
+    text-decoration: none;
 }
 
 img {
-  max-width: 100%;   /* Makes image responsive */
+  max-width: 80%; 
   height: auto;      /* Keeps aspect ratio */
-  border-radius: 8px; /* Optional rounded corners */
+  border-radius: 8px; 
+}
+
+.invert-logo {
+  filter: invert(100%);
+}
+
+h1, h2, h3, h5, a, p, ul, li {
+    font-family: "Roboto", sans-serif;
+    padding: 20;
+}
+
+div {
+    margin: 0 auto;
 }
 
 h5 {
