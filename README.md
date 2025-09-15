@@ -16,6 +16,8 @@ Simple implementation of html and css for static web application for presenting 
 
 ## Things you did in your code
 Steps on how to create GitHub page:
+- Create a public repository.
+- Push the files (HTML, CSS) to the public repository.
 - 
 
 ## Challenges when developing the application
