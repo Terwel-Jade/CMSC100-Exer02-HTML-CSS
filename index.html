@@ -10,75 +10,106 @@
     <body>
         <nav id="top">
             <div class="nav_bar">
-                <div class="flex-item" style="flex: 1">
-                    <h2>Logo</h2>
-                </div>  
-                <div class="flex-item" style="flex: 1">
-                    <a href="">Portrait</a>
-                </div>
-                <div class="flex-item" style="flex: 1">
-                    <a href="">Projects</a>
-                </div>
-                <div class="flex-item" style="flex: 1">
-                    <a href="">Skills</a>
-                </div>
-                <div class="flex-item" style="flex: 1">
-                    <a href="">Autobiography</a>
-                </div>
+                        <div class="flex-item" style="flex: 1">
+                            <img src="assets/J.png" alt="Logo" width="50" height="50">
+                        </div>  
+                        <div class="flex-item" style="flex: 1">
+                            <a href="#portait">Portrait</a>
+                        </div>
+                        <div class="flex-item" style="flex: 1">
+                            <a href="#projects">Projects</a>
+                        </div>
+                        <div class="flex-item" style="flex: 1">
+                            <a href="#skills">Skills</a>
+                        </div>
+                        <div class="flex-item" style="flex: 1">
+                            <a href="#autobiography">Autobiography</a>
+                        </div>    
             </div>
         </nav>
 
         <div class="flex-container3">
-            <div class="flex-item" style="flex: 3">
+            <div class="flex-item" id="portrait" style="flex: 3">
                 <h1>What do I look like?</h1>
-                <p>This is a paragraph</p>
-                <p>This is a paragraph</p>
-                <p>This is a paragraph</p>
-                <p>This is a paragraph</p>
-                <p>This is a paragraph</p>
-                <p>This is a paragraph</p>
-                <p>This is a paragraph</p>
-
-                <p>This is a paragraph</p>
-                <p>This is a paragraph</p>
-                <p>This is a paragraph</p>
-
+                <img src="assets/IMG_3577.JPG" alt="CBI-UPLB Portrait">
             </div>
-            <div class="flex-item" style="flex: 3">
+            <div class="flex-item" id="projects" style="flex: 3">
                 <h1>Featured Projects</h1>
-                <p>This is a paragraph</p>
-                <p>This is a paragraph</p>
-                <p>This is a paragraph</p>
-                <p>This is a paragraph</p>
+                <ul>
+                    <li>2-Player 2D Fighting Game</li>
+                        <p>
+                            Developed using Java and exported as executable .jar file for file sharing.
+                            Has a simple strafing mechanics, up, down, left, and right, with special attacks and defensive positions to block attacks.
+                            <ul>
+                                <li>
+                                    Lead game mechanics developer
+                                </li>
+                            </ul>
+                        </p>
+                    <li>Travel Planning Application</li>
+                        <p>
+                            Developed using Flutter SDK with Dart Language and exported as APK.
+                            Has authentication feature using Firebase Authentication for sign up/sign in.
+                            You can create, manage, and share your own travel plans with your friends, set itineraries, checkboxes and many more.
+                            <ul>
+                                <li>Lead authentication developer</li>
+                                <li>Profile and friends feature developer</li>
+                            </ul>
+                        </p>
+                    <li>Student Organization Database System</li>
+                        <p>
+                            Developed within Python using CustomTkinter for GUI and MySQL for database.
+                            Manage your student organization with proper database management system, you can create, search, update, and delete members of your organization.
+                            Track member students' balances and current status within your organization.
+                            <ul>
+                                <li>Lead GUI developer</li>
+                                <li>Back-end developer for database</li>
+                            </ul>
+                        </p>
+                    <li>Library Management System</li>
+                        <p>
+                            Developed using Python and executable through command terminal.
+                            This program simulates a simple book tracking system for a library.
+                        </p>
+                </ul>
             </div>
         </div>
 
         <div class="flex-container2">
-            <div class="flex-item" style="flex: 3">
+            <div class="flex-item" id="skills" style="flex: 3">
                 <h1>Skills</h1>
+                <ul>
+                    <li>Python</li>
+                    <li>C</li>
+                    <li>Java</li>
+                    <li>Dart</li>
+                    <li>SQL</li>
+                    <li>Assembly Language</li>
+                    <li>Mobile Development with Flutter SDK</li>
+                    <li>Data Analysis</li>
+                    <li>Data Structures</li>  
+                </ul>
             </div>
-            <div class="flex-item" style="flex: 3">
+            <div class="flex-item" id="autobiography" style="flex: 3">
                 <h1>Autobiography</h1>
-                <p>This is a paragraph</p>
-                <p>This is a paragraph</p>
-                <p>This is a paragraph</p>
-                <p>This is a paragraph</p>
-                <p>This is a paragraph</p>
-                <p>This is a paragraph</p>
-                <p>This is a paragraph</p>
-                <p>This is a paragraph</p>
-                <p>This is a paragraph</p>
+                <p>I am Jade Brian Terwel, born on 6th of March 2004 in Quezon City. Raised in a family of 4 children. I grew up in a religious family. I am an active member of a choir and a technical crew for worship services in our Church.
+                    i studied at the New Era University during my elementary days, before I graduate, I transefered to a public school, Cubao Elementaty School.
+                    It has been a hard adjustment for me since I do not have any friends when I changed schools.
+                    Luckily, I met some very nice people that I get friends with even though I am very shy and sometimes intimidating.
+                </p>
             </div>
         </div>
     </body>
 
     
     <footer>
-        <p>Footer Contents
-            Logo, 
-            Address / Contact Information, 
-            and Personal Website
-            Copyright Information </p>
+        <center>
+            <img src="assets/J.png" alt="Logo" width="50" height="50">
+            <h5>
+                Cubao, Quezon City, Philippines
+            </h5>
+            <h5>&copy; 2025 All Rights Reserved</h5>
         <a href="#top">Back to top</a>
+        </center>
     </footer>
 </html>

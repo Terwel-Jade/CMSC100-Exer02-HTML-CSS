@@ -36,6 +36,16 @@
     border-color: red;
 }
 
+img {
+  max-width: 100%;   /* Makes image responsive */
+  height: auto;      /* Keeps aspect ratio */
+  border-radius: 8px; /* Optional rounded corners */
+}
+
+h5 {
+    margin: 0;
+}
+
 /*  */
 html {
     scroll-behavior: smooth ;
